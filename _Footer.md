@@ -1,4 +1,4 @@
-![Screenshot 2025-01-20 231703](https://github.com/user-attachments/assets/c1a22ede-54f8-41b2-a032-74155582478c)
+
 Acrylic sheet
 Lower Embodied Energy: Acrylic sheet has a lower embodied energy compared to materials like glass or metal. The manufacturing process of acrylic sheets requires less energy, resulting in a reduced environmental impact.
 
@@ -11,3 +11,5 @@ Lightweight Construction: Acrylic sheet is lightweight, which leads to lower tra
 Long Lifespan: Acrylic sheet has a long lifespan and retains its physical properties over time. Its durability and resistance to degradation minimize the need for frequent replacements, resulting in lower embodied energy associated with maintenance and replacement activities.
 
 On using the alternate material, the embodied energy reduced by 34%
+![Screenshot 2025-01-20 232206](https://github.com/user-attachments/assets/eba5e684-bbb3-4143-b3a7-477cff0264f2)
+Total Embodied Energy (MJ) is 1.567829627(MJ)
